@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-01",
+  "skills": [
+    {
+      "name": "discuss",
+      "repo": "https://github.com/zachzhao2046/discuss.git",
+      "description": "多模型圆桌讨论：N 个模型独立作答 → 多轮互评 → 全员确认 → 修正一次；产出短结论或文档级交付物",
+      "entry": "SKILL.md",
+      "hosts": ["dsh", "claude-code", "codex", "opencode", "trae", "antigravity"]
+    }
+  ]
+}
