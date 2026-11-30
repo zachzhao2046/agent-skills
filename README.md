@@ -14,11 +14,15 @@
 
 一键（默认装到 `~/.agents/skills`，DSH / Codex / OpenCode / Antigravity 都扫这个位置）：
 
+```bat
+install.cmd                                   :: Windows 推荐，绕过默认脚本策略
+install.cmd -Target %USERPROFILE%\.claude\skills   :: Claude Code
+install.cmd -Only discuss                     :: 只装一个
+```
+
 ```powershell
-pwsh ./install.ps1                      # Windows
-pwsh ./install.ps1 -Target ~/.claude/skills   # Claude Code
-pwsh ./install.ps1 -Target ~/.trae/skills      # TRAE
-pwsh ./install.ps1 -Only discuss               # 只装一个
+# 或者显式指定（PowerShell 里默认禁止运行 .ps1）
+powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1 -Target ~/.claude/skills
 ```
 
 ```bash
