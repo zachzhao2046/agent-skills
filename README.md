@@ -1,5 +1,7 @@
 # Agent Skills
 
+[![ci](https://github.com/zachzhao2046/agent-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/zachzhao2046/agent-skills/actions/workflows/ci.yml)
+
 **一个 skill 一个仓库**，这个仓库只做索引：列出全部 agent skill、给出安装方式，不复制任何 skill 的代码。
 
 每个 skill 仓库都是自包含的——克隆下来，仓库根目录就是 `SKILL.md`，所以 `owner/repo` 这一串本身就是可被安装器识别的标识。
