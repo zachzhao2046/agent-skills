@@ -12,6 +12,8 @@
 |---|---|---|---|
 | **discuss** | [zachzhao2046/discuss](https://github.com/zachzhao2046/discuss) | 多模型圆桌讨论：清单里每个模型独立作答 → 多轮互评 → 全员确认 → 修正一次。产出可以是短结论，也可以是开发文档／架构设计／任务拆分／测试用例／报告／计划 | DSH、Claude Code、Codex、OpenCode、TRAE、Antigravity |
 
+> 新人从 discuss 开始：[分步安装指南（DSH）](https://github.com/zachzhao2046/discuss#快速开始dsh-新人安装指南)——装 skill、勾选模型、新开对话、`/discuss models`、开跑。
+
 ## 安装
 
 一键（默认装到 `~/.agents/skills`，DSH / Codex / OpenCode / Antigravity 都扫这个位置）：
